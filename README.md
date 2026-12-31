@@ -32,12 +32,26 @@ Definitions:
 5. Install libraries:
    `python -m pip install -r requirements.txt`
 6. Run:
-   `python src/financial_analysis.py`
+   `python python_analysis/financial_analysis.py`
 
 The script prints KPIs and creates cleaned data, summary CSVs and PNG charts in `output/`.
 
-## SQL practice
-Use SQLite, DB Browser for SQLite, or another SQL client. Create the table using `sql/schema.sql`, import `data/financial_data.csv` into a table named `financial_transactions`, then run `sql/analysis_queries.sql`.
+## SQL Analysis
+
+Database: MySQL  
+Schema: financial_analytics  
+Table: financial_transactions
+
+The SQL scripts cover:
+
+- Overall financial KPIs
+- Monthly revenue and profit
+- Product profitability
+- Regional performance
+- Products with negative profit
+- Year-over-year revenue
+
+Run the SQL scripts using MySQL Workbench after importing the dataset.
 
 For SQLite command-line users, a convenient alternative is to import the CSV using DB Browser for SQLite's **Import → Table from CSV file** option. Ensure the table name is `financial_transactions`.
 
